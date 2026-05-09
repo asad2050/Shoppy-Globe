@@ -1,12 +1,34 @@
-# React + Vite
+# ShoppyGlobe E-commerce
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[View on GitHub](https://github.com/asad2050/Shoppy-Globe)
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## Expanding the ESLint configuration
+This is a modern E-commerce application built with React, Redux Toolkit, Tailwind CSS v4, and React Router. It fetches product data from the DummyJSON API and features a shopping cart system, search functionality, and detailed product views.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+- **Product Listing**: Browse products with categories and prices.
+- **Search**: Real-time product filtering using Redux state.
+- **Cart Management**: Add, remove, and update quantities of items in the cart.
+- **Product Details**: View extensive information about each product.
+- **Checkout**: A simplified checkout process with form validation.
+- **Performance**: Lazy loading of pages for faster initial load.
+- **Responsive Design**: Styled with Tailwind CSS for all screen sizes.
+
+## How to Run
+1. Clone the repository and navigate to the `shoppyglobe` folder.
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+## Tech Stack
+- **Framework**: React 19
+- **State Management**: Redux Toolkit
+- **Routing**: React Router 7
+- **Styling**: Tailwind CSS v4
+- **API**: [DummyJSON](https://dummyjson.com/)
